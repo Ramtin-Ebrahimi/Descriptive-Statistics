@@ -32,7 +32,7 @@ The script defines several custom functions to calculate and display key statist
 ```python
 def data_median(data, column):
     return f'{column}: {np.median(data[column])}'
-
+```
 
 # Project2
 # 📊 Monthly Income Data Analysis
